@@ -1,10 +1,12 @@
 # NAME: Custom_V2EX
-# DESC: V2EX Dedicated Rules
+# DESC: V2EX Dedicated Rules (Main Site & Static Assets CDN)
 # AUTHOR: BeanJelly
 # REPO: https://github.com/BeanJelly/loon-rules
-# UPDATED: 2026-11-27 14:22:00
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
+# UPDATED: 2026-12-10 13:45:00
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
 
+DOMAIN-SUFFIX,v2ex.assets.uxengine.net
 DOMAIN-SUFFIX,v2ex.co
 DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.global.ssl.fastly.net

@@ -13,7 +13,7 @@
 | `rules/Custom_Claude.lsr` | 4 | `Claude` | Claude / Anthropic / Artifacts 补充 |
 | `rules/Custom_Gemini.lsr` | 9 | `Gemini` | Gemini / AI Studio / Labs 补充 |
 | `rules/Custom_AppleAI.lsr` | 7 | `AppleAI` | Apple Intelligence 专属分流（国内纯直连时可关闭） |
-| `rules/Custom_V2EX.lsr` | 2 | `V2EX` | V2EX 专属分流（推荐自建干净 IP 防 Cloudflare 验证） |
+| `rules/Custom_V2EX.lsr` | 4 | `V2EX` | V2EX 主站与静态资源 CDN 专属分流 |
 | `rules/Custom_Media.lsr` | 16 | `海外流媒体` | 自定义流媒体与视频站（需排在 `CN REGION` 之前） |
 | `rules/Custom_JP.lsr` | 1 | `日本稳定策略` | 自定义日本线路域名 |
 | `rules/Custom_Direct.lsr` | 46 | `DIRECT` | 自定义国内直连、音乐、图床及虚拟网段 |
